@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 
+import lib.session
 from conference_badges import (
     badge_maker, batch_badge_creator,
     assign_rooms, printer
